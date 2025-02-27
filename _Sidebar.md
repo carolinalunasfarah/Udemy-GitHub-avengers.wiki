@@ -4,4 +4,4 @@
 
 2. [About](About)
 
-### Footer
+### [Footer](Footer)
